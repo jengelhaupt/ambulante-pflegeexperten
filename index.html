@@ -11,9 +11,9 @@
   <header class="kopf">
     <div class="breite kopf-inhalt">
       <a href="index.html" class="logo"><img src="img/logo.svg" alt="Ambulante Pflege-Experten – zur Startseite" width="250" height="98"></a>
-      <details class="burger">
-        <summary aria-label="Menü"><span></span></summary>
-        <nav aria-label="Mobiles Menü">
+      <div class="burger">
+        <button type="button" aria-label="Menü" aria-expanded="false" aria-controls="seitenmenue"><span></span></button>
+        <nav id="seitenmenue" aria-label="Mobiles Menü">
           <ul>
             <li><a>Unser Team</a></li>
             <li><a href="leistungen.html">Leistungen</a></li>
@@ -24,7 +24,7 @@
             <li><a>Datenschutz</a></li>
           </ul>
         </nav>
-      </details>
+      </div>
       <nav class="hauptmenue" aria-label="Hauptmenü">
         <a href="leistungen.html">Leistungen</a>
         <!-- href ergänzen, sobald diese Seiten existieren -->
