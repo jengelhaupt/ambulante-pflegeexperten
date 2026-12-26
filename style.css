@@ -83,3 +83,27 @@ address { font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   .startseite .kontakt a { animation: none; }
 }
+
+/* Burger-Menü (nur Handy) */
+.burger { display: none; }
+@media (max-width: 767px) {
+  .hauptmenue { display: none; }
+  .kopf-inhalt { row-gap: 1rem; }
+  .logo { width: auto; margin-right: auto; }
+  .logo img { width: min(250px, 62vw); margin: 0; }
+  .burger { display: block; }
+  .burger button { position: relative; z-index: 120; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; }
+  .burger span { position: relative; display: block; width: 28px; height: 3px; border-radius: 2px; background: var(--text); }
+  .burger span::before, .burger span::after { content: ""; position: absolute; left: 0; width: 28px; height: 3px; border-radius: 2px; background: var(--text); }
+  .burger span::before { top: -9px; }
+  .burger span::after { top: 9px; }
+  .burger nav { display: block; position: fixed; z-index: 110; top: 0; right: 0; bottom: 0; width: min(80vw, 320px); padding-top: 6rem; background: #fff; overflow-y: auto; box-shadow: -8px 0 24px rgba(0,0,0,.25); transform: translateX(105%); visibility: hidden; transition: transform .35s ease, visibility .35s; }
+  .burger.offen nav { transform: translateX(0); visibility: visible; }
+  .burger ul { list-style: none; }
+  .burger li a { display: block; padding: .8rem 1.5rem; border-bottom: 1px solid #ddd; }
+  .kontakt { width: 100%; justify-content: center; }
+  body.menue-offen { overflow: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .burger nav { transition: none !important; }
+}
