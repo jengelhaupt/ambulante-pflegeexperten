@@ -68,7 +68,7 @@ address { font-style: normal; }
 
 /* Lauflicht über Telefonnummer und Mailadresse */
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .kontakt a {
+  .startseite .kontakt a {
     background: linear-gradient(90deg, var(--text) 33.33%, var(--orange) 33.33% 66.66%, var(--text) 66.66%) 100% 0 / 300% 100%;
     -webkit-background-clip: text; background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -81,5 +81,5 @@ address { font-style: normal; }
   90%, 100% { background-position: 0 0; }   /* wieder Originalfarbe */
 }
 @media (prefers-reduced-motion: reduce) {
-  .kontakt a { animation: none; }
+  .startseite .kontakt a { animation: none; }
 }
