@@ -7,11 +7,25 @@
   <meta name="description" content="Behandlungspflege, Pflegeleistungen, Hauswirtschaft, Betreuung und Beratung in Hörselgau.">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="startseite">
   <header class="kopf">
     <div class="breite kopf-inhalt">
-      <a href="index.html" class="logo"><img src="img/logo.svg" alt="Ambulante Pflege-Experten – zur Startseite" width="325" height="98"></a>
-      <nav aria-label="Hauptmenü">
+      <a href="index.html" class="logo"><img src="img/logo.svg" alt="Ambulante Pflege-Experten – zur Startseite" width="250" height="98"></a>
+      <div class="burger">
+        <button type="button" aria-label="Menü" aria-expanded="false" aria-controls="seitenmenue"><span></span></button>
+        <nav id="seitenmenue" aria-label="Mobiles Menü">
+          <ul>
+            <li><a>Unser Team</a></li>
+            <li><a href="leistungen.html">Leistungen</a></li>
+            <li><a>Preise</a></li>
+            <li><a>Öffnungszeiten</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+            <li><a>Impressum</a></li>
+            <li><a>Datenschutz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <nav class="hauptmenue" aria-label="Hauptmenü">
         <a href="leistungen.html" aria-current="page">Leistungen</a>
         <!-- href ergänzen, sobald diese Seiten existieren -->
         <a>Preise</a>
@@ -96,5 +110,6 @@
     </div>
   </footer>
   <script src="consent.js"></script>
+    <script src="menu.js"></script>
 </body>
 </html>
