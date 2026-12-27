@@ -106,6 +106,7 @@ address { font-style: normal; }
 }
 @media (prefers-reduced-motion: reduce) {
   .burger nav { transition: none !important; }
+  }
 
 /* Kontaktformular */
 .formular { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; margin-top: 1.5rem; }
