@@ -150,3 +150,39 @@ nav a { border-bottom: 3px solid var(--orange); }
   .fuss-logo { align-self: flex-start; margin: .4rem 0 0; }
   .fuss-spalten { display: contents; }
 }
+
+/* Mobiler Header: Logo halbe Breite, rechts Mail, Standort, Menü; darunter Telefon */
+.kopf-icons { display: none; }
+@media (max-width: 767px) {
+  .kopf-inhalt { column-gap: .25rem; row-gap: .5rem; }
+  .logo { width: 50%; }
+  .logo img { width: 100%; }
+  .kopf-icons { display: flex; margin-left: auto; }
+  .kopf-icons a { width: 40px; height: 44px; display: grid; place-items: center; }
+  .kopf-icons svg { width: 30px; height: 30px; fill: none; stroke: var(--orange); stroke-width: 2; stroke-linejoin: round; }
+  .kopf-icons img { width: 22px; }
+  .kontakt { justify-content: flex-end; }
+  .kontakt .pin-link, .kontakt img, .kontakt .mailzeile { display: none; }
+}
+
+/* Mobil: eigenes Mail-Icon, Telefonnummer zentriert im orangen Rahmen */
+.hoerer { display: none; }
+@media (max-width: 767px) {
+  .kontakt { justify-content: center; }
+  .kontakt .fonlabel { display: none; }
+  .kontakt a[href^="tel:"] { display: inline-flex; align-items: center; gap: .6rem; padding: .55rem 1.4rem; border: 2px solid var(--orange); border-radius: 8px; font-size: 1.05rem; }
+  .hoerer { display: block; width: 20px; height: 20px; flex: none; fill: #000; }
+}
+
+/* Mobil: Telefonrahmen bündig mit Logo und Burger-Linien, mehr Luft */
+@media (max-width: 767px) {
+  .kontakt { margin-top: .75rem; }
+  .kontakt p { width: 100%; padding-right: 8px; }
+  .kontakt a[href^="tel:"] { display: flex; justify-content: center; padding: .4rem 1rem; }
+}
+
+/* Desktop: vier Menüpunkte und Kontakt in einer Zeile */
+@media (min-width: 768px) {
+  .hauptmenue { gap: .75rem clamp(1.25rem, 2vw, 4.5rem); }
+  .kopf-inhalt { column-gap: 2rem; }
+}
