@@ -107,7 +107,7 @@ address { font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   .burger nav { transition: none !important; }
 
-  /* Kontaktformular */
+/* Kontaktformular */
 .formular { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; margin-top: 1.5rem; }
 .formular label { display: flex; flex-direction: column; gap: .35rem; font-weight: 600; min-width: 0; }
 .formular input, .formular textarea { font: inherit; font-weight: 400; width: 100%; padding: .7rem .9rem; border: 1px solid #707070; border-radius: 6px; background: #fff; color: #000; }
@@ -123,4 +123,17 @@ address { font-style: normal; }
 .meldung { border: 2px solid var(--orange); border-radius: 6px; padding: .8rem 1rem; }
 .meldung[hidden] { display: none; }
 @media (max-width: 767px) { .formular { grid-template-columns: 1fr; } .formular button { justify-self: stretch; } }
-}
+
+/* Kontaktseite: eine zentrierte Spalte, Beschriftung im Feld */
+.text.kontaktseite { width: min(87%, 720px); }
+.kontaktseite h1, .kontaktseite h1 + p { text-align: center; }
+.kontaktseite .formular { grid-template-columns: 1fr; gap: 1rem; }
+.formular label.schwebend { position: relative; display: block; font-weight: 400; }
+.formular .schwebend input { height: 3.6rem; padding: 1.3rem .9rem .3rem; }
+.formular .schwebend textarea { display: block; padding-top: 1.8rem; }
+.schwebend > span { position: absolute; left: .95rem; top: 1.8rem; transform: translateY(-50%); color: #555; pointer-events: none; transition: top .15s, font-size .15s; }
+.schwebend input:focus + span, .schwebend input:not(:placeholder-shown) + span,
+.schwebend textarea:focus + span, .schwebend textarea:not(:placeholder-shown) + span { top: .9rem; font-size: .75em; }
+.kontaktseite .formular button { justify-self: stretch; text-transform: uppercase; letter-spacing: .08em; }
+.kontaktseite .hinweis { margin-top: 2rem; font-size: .8em; color: #444; }
+.kontaktseite .hinweis a { text-decoration: underline; }
