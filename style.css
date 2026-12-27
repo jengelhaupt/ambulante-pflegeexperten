@@ -32,7 +32,7 @@ nav a { border-bottom: 3px solid var(--orange); }
 
 .kacheln { width: min(87%, 1433px); margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: clamp(1.5rem, 3.3vw, 64px); }
 .kachel { text-align: center; font-weight: 700; font-size: clamp(1.4rem, 2.6vw, 2rem); width: 100%; max-width: 435px; justify-self: center; }
-.kachel img { width: 100%; border: 1px solid #F15D22; margin-bottom: .75rem; }
+.kachel img { width: 100%; border: 1px solid #3C3C3C; margin-bottom: .75rem; }
 .kachel span { display: inline-block; }
 .kachel span::after { content: ""; display: block; height: 10px; border-radius: 5px; background: var(--orange); }
 
