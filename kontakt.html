@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Ambulante Pflege-Experten Hörselgau</title>
+  <meta name="description" content="Kontaktformular der Ambulanten Pflege-Experten in Hörselgau.">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <header class="kopf">
+    <div class="breite kopf-inhalt">
+      <a href="index.html" class="logo"><img src="img/logo.svg" alt="Ambulante Pflege-Experten – zur Startseite" width="325" height="98"></a>
+      <div class="burger">
+        <button type="button" aria-label="Menü" aria-expanded="false" aria-controls="seitenmenue"><span></span></button>
+        <nav id="seitenmenue" aria-label="Mobiles Menü">
+          <ul>
+            <li><a>Unser Team</a></li>
+            <li><a href="leistungen.html">Leistungen</a></li>
+            <li><a>Preise</a></li>
+            <li><a>Öffnungszeiten</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a>Impressum</a></li>
+            <li><a>Datenschutz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <nav class="hauptmenue" aria-label="Hauptmenü">
+        <a href="leistungen.html">Leistungen</a>
+        <!-- href ergänzen, sobald diese Seiten existieren -->
+        <a>Preise</a>
+        <a>Unser Team</a>
+      </nav>
+      <div class="kontakt">
+        <img src="img/pin.svg" alt="" width="56" height="80">
+        <p>fon: <a href="tel:+4936226599430">03622 6599430</a><br>
+        Mail: <a href="mailto:info@ambulante-pflege-experten.de">info@ambulante-pflege-experten.de</a></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="breite">
+      <img class="startbild" src="img/startbild.jpg" alt="Pflegekraft im Gespräch mit einem älteren Menschen" width="1920" height="700">
+    </div>
+
+    <section class="text">
+      <h1>Kontakt</h1>
+      <p>Schreiben Sie uns. Felder mit <span class="pflicht">*</span> sind Pflichtfelder.</p>
+      <p id="meldung" class="meldung" role="status" hidden></p>
+
+      <form class="formular" action="kontakt.php" method="post" enctype="multipart/form-data">
+        <label><span>Vorname <span class="pflicht">*</span></span><input name="vorname" autocomplete="given-name" maxlength="80" required></label>
+        <label><span>Name <span class="pflicht">*</span></span><input name="name" autocomplete="family-name" maxlength="80" required></label>
+        <label><span>E-Mail <span class="pflicht">*</span></span><input type="email" name="email" autocomplete="email" maxlength="150" required></label>
+        <label>Telefon für evtl. Rückfragen<input type="tel" name="telefon" autocomplete="tel" maxlength="40"></label>
+        <label class="ganz">Anfrage<textarea name="anfrage" rows="9" maxlength="5000"></textarea></label>
+        <label class="ganz">Dateien hochladen (PDF, JPG, PNG, zusammen höchstens 5 MB)
+          <input type="file" name="dateien[]" accept=".pdf,.jpg,.jpeg,.png" multiple></label>
+        <!-- Spamschutz: bleibt für Menschen unsichtbar -->
+        <input class="falle" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ganz haken"><input type="checkbox" name="datenschutz" value="ja" required>
+          <span>Ich willige ein, dass meine Angaben und Dateien, auch Angaben zur Gesundheit, zur Bearbeitung meiner Anfrage verarbeitet werden. Die Einwilligung kann ich jederzeit per E-Mail widerrufen. Näheres steht in der <!-- href="datenschutz.html" ergänzen --><a>Datenschutzerklärung</a>. <span class="pflicht">*</span></span></label>
+        <button type="submit" class="ganz">Anfrage senden</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="fuss" id="kontakt">
+    <div class="fuss-logo"><img src="img/logo.svg" alt="Ambulante Pflege-Experten" width="325" height="98"></div>
+    <div class="fuss-spalten">
+      <address>Ambulante Pflegeexperten<br>Kirchplatz 9<br>99880 Hörselgau</address>
+      <ul>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a>Öffnungszeiten</a></li>
+        <li><a>Über uns</a></li>
+      </ul>
+      <ul>
+        <li><a>Impressum</a></li>
+        <li><a>Datenschutz</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><button type="button" class="consent-link" data-consent-oeffnen>Cookie-Einstellungen</button></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="consent.js"></script>
+  <script src="menu.js?v=4"></script>
+  <script src="formular.js"></script>
+</body>
+</html>
