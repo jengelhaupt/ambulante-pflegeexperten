@@ -43,8 +43,6 @@
     <div class="breite">
       <img class="startbild" src="img/startbild.jpg" alt="Pflegekraft im Gespräch mit einem älteren Menschen" width="1920" height="700">
     </div>
-
-    <section class="text">
       <h1>Kontakt</h1>
       <p>Sie haben Fragen zur Pflege, benötigen Unterstützung bei der Organisation der häuslichen Versorgung oder möchten sich über Ihre Möglichkeiten informieren?</p> 
 <p>Wir beraten Sie gerne persönlich und nehmen uns Zeit für Ihr Anliegen. Auch Angehörigen stehen wir mit Rat und Unterstützung zur Seite. Gemeinsam finden wir eine passende Lösung.
@@ -55,23 +53,26 @@ Kirchplatz 9 </br>
 Telefon: 03622 / 6599430</br>
 E-Mail: info@pflege-experten-hoersel.de</p>
  <p>Kompetent in der Pflege – menschlich im Miteinander. Wir freuen uns darauf, Sie  kennenzulernen! </p>  </br>
-            <h2>Kontaktformular</h2>
-      <p>Schreiben Sie uns. Felder mit <span class="pflicht">*</span> sind Pflichtfelder.</p>
+    <section class="text kontaktseite">
+      <h2>Kontaktformular</h12>
+      <p>Schreiben Sie uns eine Nachricht. Wir freuen uns auf Ihre Kontaktaufnahme.<br>Felder mit <span class="pflicht">*</span> sind Pflichtfelder.</p>
       <p id="meldung" class="meldung" role="status" hidden></p>
+
       <form class="formular" action="kontakt.php" method="post" enctype="multipart/form-data">
-        <label><span>Vorname <span class="pflicht">*</span></span><input name="vorname" autocomplete="given-name" maxlength="80" required></label>
-        <label><span>Name <span class="pflicht">*</span></span><input name="name" autocomplete="family-name" maxlength="80" required></label>
-        <label><span>E-Mail <span class="pflicht">*</span></span><input type="email" name="email" autocomplete="email" maxlength="150" required></label>
-        <label>Telefon für evtl. Rückfragen<input type="tel" name="telefon" autocomplete="tel" maxlength="40"></label>
-        <label class="ganz">Anfrage<textarea name="anfrage" rows="9" maxlength="5000"></textarea></label>
+        <label class="schwebend"><input placeholder=" " name="vorname" autocomplete="given-name" maxlength="80" required><span>Vorname <span class="pflicht">*</span></span></label>
+        <label class="schwebend"><input placeholder=" " name="name" autocomplete="family-name" maxlength="80" required><span>Name <span class="pflicht">*</span></span></label>
+        <label class="schwebend"><input placeholder=" " type="email" name="email" autocomplete="email" maxlength="150" required><span>E-Mail <span class="pflicht">*</span></span></label>
+        <label class="schwebend"><input placeholder=" " type="tel" name="telefon" autocomplete="tel" maxlength="40"><span>Telefon für evtl. Rückfragen</span></label>
+        <label class="schwebend ganz"><textarea placeholder=" " name="anfrage" rows="9" maxlength="5000"></textarea><span>Anfrage</span></label>
         <label class="ganz">Dateien hochladen (PDF, JPG, PNG, zusammen höchstens 5 MB)
           <input type="file" name="dateien[]" accept=".pdf,.jpg,.jpeg,.png" multiple></label>
         <!-- Spamschutz: bleibt für Menschen unsichtbar -->
         <input class="falle" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label class="ganz haken"><input type="checkbox" name="datenschutz" value="ja" required>
           <span>Ich willige ein, dass meine Angaben und Dateien, auch Angaben zur Gesundheit, zur Bearbeitung meiner Anfrage verarbeitet werden. Die Einwilligung kann ich jederzeit per E-Mail widerrufen. Näheres steht in der <!-- href="datenschutz.html" ergänzen --><a>Datenschutzerklärung</a>. <span class="pflicht">*</span></span></label>
-        <button type="submit" class="ganz">Anfrage senden</button>
+        <button type="submit" class="ganz">Senden</button>
       </form>
+      <p class="hinweis"><strong>Datenschutzhinweis:</strong> Wir verarbeiten Ihre personenbezogenen Daten nach der DSGVO und dem BDSG. Einzelheiten und Ihre Rechte finden Sie in unserer <!-- href="datenschutz.html" ergänzen --><a>Datenschutzerklärung</a>.</p>
     </section>
   </main>
 
