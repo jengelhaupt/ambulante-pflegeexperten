@@ -127,7 +127,7 @@ address { font-style: normal; }
 
 /* Kontaktseite: eine zentrierte Spalte, Beschriftung im Feld */
 .text.kontaktseite { width: min(87%, 720px); }
-.kontaktseite h1, .kontaktseite h1 + p { text-align: center; }
+.kontaktseite h1, .kontaktseite h1 + p { text-align: left; }
 .kontaktseite .formular { grid-template-columns: 1fr; gap: 1rem; }
 .formular label.schwebend { position: relative; display: block; font-weight: 400; }
 .formular .schwebend input { height: 3.6rem; padding: 1.3rem .9rem .3rem; }
