@@ -162,7 +162,7 @@ nav a { border-bottom: 3px solid var(--orange); }
   .kopf-icons svg { width: 30px; height: 30px; fill: none; stroke: var(--orange); stroke-width: 2; stroke-linejoin: round; }
   .kopf-icons img { width: 22px; }
   .kontakt { justify-content: flex-end; }
-  .kontakt img, .kontakt .mailzeile { display: none; }
+  .kontakt .pin-link, .kontakt img, .kontakt .mailzeile { display: none; }
 }
 
 /* Mobil: eigenes Mail-Icon, Telefonnummer zentriert im orangen Rahmen */
@@ -179,4 +179,10 @@ nav a { border-bottom: 3px solid var(--orange); }
   .kontakt { margin-top: .75rem; }
   .kontakt p { width: 100%; padding-right: 8px; }
   .kontakt a[href^="tel:"] { display: flex; justify-content: center; padding: .4rem 1rem; }
+}
+
+/* Desktop: vier Menüpunkte und Kontakt in einer Zeile */
+@media (min-width: 768px) {
+  .hauptmenue { gap: .75rem clamp(1.25rem, 2vw, 4.5rem); }
+  .kopf-inhalt { column-gap: 2rem; }
 }
