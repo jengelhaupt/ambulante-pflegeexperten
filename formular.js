@@ -5,7 +5,7 @@
 
   datei.addEventListener('change', function () {
     var summe = Array.from(datei.files).reduce(function (s, f) { return s + f.size; }, 0);
-    datei.setCustomValidity(summe > 5 * 1024 * 1024 ? 'Die Dateien dürfen zusammen höchstens 5 MB groß sein.' : '');
+    datei.setCustomValidity(summe > 5 * 1024 * 1024 ? 'Die Datei darf höchstens 5 MB groß sein.' : '');
     datei.reportValidity();
   });
 
