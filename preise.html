@@ -53,7 +53,29 @@
       <p>Die Kosten unserer Leistungen richten sich nach der jeweiligen Versorgungssituation und den individuellen Bedürfnissen.</p>
       <p>Ärztlich verordnete Behandlungspflege wird bei entsprechender Genehmigung durch die Krankenkasse übernommen. Pflegeleistungen können abhängig von den persönlichen Voraussetzungen über die Pflegekasse finanziert werden.</p>
       <p>Auch private Leistungen sind nach individueller Absprache möglich.</p>
-      <p>Gerne informieren wir Sie persönlich über die verschiedenen Möglichkeiten.</p>
+      <p>Gerne informieren wir Sie persönlich über die verschiedenen Möglichkeiten. Rufen Sie uns gerne an oder schreiben Sie ihre Anfrage in das untenstehende Formular. Wir werden uns schnellstmöglich mit ihnen in Verbindung setzen.</p>
+    </section>
+     <section class="text kontaktseite">
+<p>Felder mit <span class="pflicht">*</span> sind Pflichtfelder.</p>
+      <p id="meldung" class="meldung" role="status" hidden></p>
+
+      <form class="formular" action="https://formsubmit.co/j.engelhaupt@icloud.com" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="_next" value="https://jengelhaupt.github.io/ambulante-pflegeexperten/kontakt.html?status=ok">
+        <input type="hidden" name="_subject" value="Anfrage über die Ambulante Pflegeexperten Hörselgau">
+        <label class="schwebend"><input placeholder=" " name="vorname" autocomplete="given-name" maxlength="80" required><span>Vorname <span class="pflicht">*</span></span></label>
+        <label class="schwebend"><input placeholder=" " name="name" autocomplete="family-name" maxlength="80" required><span>Name <span class="pflicht">*</span></span></label>
+        <label class="schwebend"><input placeholder=" " type="email" name="email" autocomplete="email" maxlength="150" required><span>E-Mail <span class="pflicht">*</span></span></label>
+        <label class="schwebend"><input placeholder=" " type="tel" name="telefon" autocomplete="tel" maxlength="40"><span>Telefon für evtl. Rückfragen</span></label>
+        <label class="schwebend ganz"><textarea placeholder=" " name="anfrage" rows="9" maxlength="5000"></textarea><span>Anfrage</span></label>
+        <label class="ganz">Datei hochladen (PDF, JPG, PNG, höchstens 5 MB)
+          <input type="file" name="attachment" accept=".pdf,.jpg,.jpeg,.png"></label>
+        <!-- Spamschutz: bleibt für Menschen unsichtbar -->
+        <input class="falle" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ganz haken"><input type="checkbox" name="datenschutz" value="ja" required>
+          <span>Ich willige ein, dass meine Angaben und Dateien, auch Angaben zur Gesundheit, zur Bearbeitung meiner Anfrage verarbeitet werden. Die Einwilligung kann ich jederzeit per E-Mail widerrufen. Näheres steht in der <!-- href="datenschutz.html" ergänzen --><a href="datenschutz.html">Datenschutzerklärung</a>. <span class="pflicht">*</span></span></label>
+        <button type="submit" class="ganz">Senden</button>
+      </form>
+      <p class="hinweis"><strong>Datenschutzhinweis:</strong> Wir verarbeiten Ihre personenbezogenen Daten nach der DSGVO und dem BDSG. Einzelheiten und Ihre Rechte finden Sie in unserer <!-- href="datenschutz.html" ergänzen --><a href="datenschutz.html">Datenschutzerklärung</a>.</p>
     </section>
   </main>
 
@@ -77,6 +99,7 @@
     </div>
   </footer>
   <script src="consent.js"></script>
+    <script src="formular.js"></script>
   <script src="menu.js?v=9"></script>
 </body>
 </html>
