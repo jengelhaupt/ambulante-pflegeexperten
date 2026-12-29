@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Öffnungszeiten – Ambulante Pflege-Experten Hörselgau</title>
+  <meta name="description" content="Öffnungszeiten der Ambulanten Pflege-Experten in Hörselgau.">
+  <link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+  <header class="kopf">
+    <div class="breite kopf-inhalt">
+      <a href="index.html" class="logo"><img src="img/logo_pflegeexperten.svg" alt="Ambulante Pflege-Experten – zur Startseite" width="325" height="98"></a>
+      <div class="kopf-icons">
+        <a href="mailto:info@pflege-experten-hoersel.de" aria-label="E-Mail schreiben"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></a>
+        <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x47a4814a80d6cf2f:0x2886e622ab4838f0?sa=X&amp;ved=1t:8290&amp;ictx=111" target="_blank" rel="noopener noreferrer" aria-label="Standort in Google Maps öffnen"><img src="img/pin.svg" alt="" width="56" height="80"></a>
+      </div>
+      <div class="burger">
+        <button type="button" aria-label="Menü" aria-expanded="false" aria-controls="seitenmenue"><span></span></button>
+        <nav id="seitenmenue" aria-label="Mobiles Menü">
+          <ul>
+            <li><a>Unser Team</a></li>
+            <li><a href="leistungen.html">Leistungen</a></li>
+            <li><a href="preise.html">Preise</a></li>
+            <li><a href="oeffnungszeiten.html">Öffnungszeiten</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <nav class="hauptmenue" aria-label="Hauptmenü">
+        <a href="leistungen.html">Leistungen</a>
+        <!-- href ergänzen, sobald diese Seiten existieren -->
+        <a href="preise.html">Preise</a>
+        <a>Unser Team</a>
+        <a href="oeffnungszeiten.html">Öffnungszeiten</a>
+      </nav>
+      <div class="kontakt">
+        <a class="pin-link" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x47a4814a80d6cf2f:0x2886e622ab4838f0?sa=X&amp;ved=1t:8290&amp;ictx=111" target="_blank" rel="noopener noreferrer" aria-label="Standort in Google Maps öffnen"><img src="img/pin.svg" alt="" width="56" height="80"></a>
+        <p><span class="fonlabel">fon: </span><a href="tel:+4936226599430"><svg class="hoerer" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l1.5 5-2.3 1.7a12 12 0 0 0 6.1 6.1L16 13.500l5 1.500v4a2 2 0 0 1-2 2C10.200 21 3 13.800 3 5a2 2 0 0 1 2-2z"/></svg>03622 6599430</a><span class="mailzeile"><br>Mail: <a href="mailto:info@pflege-experten-hoersel.de">info@pflege-experten-hoersel.de</a></span></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="breite">
+      <img class="startbild" src="img/startbild.jpg" alt="Pflegekraft im Gespräch mit einem älteren Menschen" width="1920" height="700">
+    </div>
+
+    <section class="text">
+      <h1>Öffnungszeiten</h1>
+      <p id="zeiten-status" role="status">Die Öffnungszeiten werden direkt von Google geladen. Dafür benötigen wir Ihre Einwilligung.
+        <button type="button" class="consent-link" data-consent-oeffnen><u>Einstellungen öffnen</u></button></p>
+      <ul id="zeiten-liste"></ul>
+      <p id="zeiten-quelle" hidden><small>Quelle: <span translate="no">Google Maps</span></small></p>
+    </section>
+  </main>
+
+  <footer class="fuss" id="kontakt">
+    <div class="fuss-logo"><img src="img/logo_pflegeexperten.svg" alt="Ambulante Pflege-Experten" width="325" height="98"></div>
+    <div class="fuss-spalten">
+      <address>Ambulante Pflegeexperten<br>Kirchplatz 9<br>99880 Hörselgau</address>
+      <ul>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a href="oeffnungszeiten.html">Öffnungszeiten</a></li>
+        <li><a>Über uns</a></li>
+      </ul>
+      <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+      <ul>
+        <li><button type="button" class="consent-link" data-consent-oeffnen>Cookie-Einstellungen</button></li>
+      </ul>
+    </div>
+  </footer>
+  <script type="text/plain" data-consent="extern" data-src="oeffnungszeiten.js"></script>
+  <script src="consent.js"></script>
+  <script src="menu.js?v=9"></script>
+</body>
+</html>
